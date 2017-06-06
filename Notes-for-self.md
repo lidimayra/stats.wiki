@@ -1,2 +1,10 @@
+### Links to get started
 - https://github.com/GoogleCloudPlatform/python-docs-samples/tree/master/container_engine/django_tutorial
 - https://cloud.google.com/container-engine/docs/tutorials/hello-node
+
+
+### Pull image from gcloud Container Registry
+```
+# Format: [HOSTNAME]/[YOUR-PROJECT-ID]/[IMAGE] 
+gcloud docker -- pull gcr.io/stats-169722/stats:v3
+```
